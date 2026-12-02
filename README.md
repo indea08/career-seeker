@@ -1,5 +1,20 @@
 # Career Seeker
 
+## Project Status
+
+-[x] Phase 1- Project planning and requirements -[x] Phase 2- UI/UX Designing -[x] Phase 3- Development of environment setup -[x] Phase 4- Git and GitHub source control
+-[] Phase 5- Development of MySQL databse
+-[] Phase 6- Node.js backend development
+-[] Phase 7- REST API development
+-[] Phase 8- Vue.js frontend development
+-[] Phase 9- Integration of Frontend and backend
+-[] Phase 10- Application functionality
+-[] Phase 11- Application testing
+-[] Phase 12- Deploying database to Azure
+-[] Phase 13- Deploying application to Azure
+-[] Phase 14- Configuration of CI/CD pipelien
+-[] Phase 15- Finishing up final documentation
+
 ## Project Overview
 
 Career Seeker is a web application hosted on the cloud that assists graduate students with tracking and managing job applications. It provides a centralized place for recording employment opportunities, monitoring application statuses, and comparing salaries.
@@ -30,6 +45,13 @@ As a user, I want to filter applications by status so I can monitor progress.
 
 US-07
 As a user,I want to filter applications by expected salary.
+
+## Deployment
+
+The application is planned to be deployed to Microsoft Azure using GitHub actions for CI/CD.
+
+-Live Application URL: Currently pending deployment
+-GitHub Repository URL: https://github.com/indea08/career-seeker
 
 ## Technology Stack
 
