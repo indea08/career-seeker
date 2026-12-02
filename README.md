@@ -2,8 +2,7 @@
 
 ## Project Status
 
--[x] Phase 1- Project planning and requirements -[x] Phase 2- UI/UX Designing -[x] Phase 3- Development of environment setup -[x] Phase 4- Git and GitHub source control -[x] Phase 5- Development of MySQL databse -[x] Phase 6- Node.js backend development
--[] Phase 7- REST API development
+-[x] Phase 1- Project planning and requirements -[x] Phase 2- UI/UX Designing -[x] Phase 3- Development of environment setup -[x] Phase 4- Git and GitHub source control -[x] Phase 5- Development of MySQL databse -[x] Phase 6- Node.js backend development -[x] Phase 7- REST API development
 -[] Phase 8- Vue.js frontend development
 -[] Phase 9- Integration of Frontend and backend
 -[] Phase 10- Application functionality
@@ -113,3 +112,9 @@ The backend was tested using Node.js and Postman to verify availablity and datab
 #### Database Health Check
 
 ![Database Health](docs/screenshots/postman-database-health.png)
+
+## API Endpoints
+
+The Career Seeker API uses Node.js and Express to perform CRUD operations against the MySQL database.
+
+All four CRUD operations were successfully tested using Postman and MySQL Workbench.

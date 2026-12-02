@@ -8,6 +8,7 @@ require("dotenv").config({
 });
 
 const db = require("./config/db");
+const applicationRoutes = require("./routes/applications");
 
 const app = express();
 const PORT = Number(process.env.PORT) || 3000;
@@ -57,6 +58,9 @@ app.get("/api/health/db", async (req, res) => {
     });
   }
 });
+
+// Application API routes
+app.use("/api/applications", applicationRoutes);
 
 // Handle unknown routes
 app.use((req, res) => {
