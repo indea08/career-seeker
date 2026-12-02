@@ -2,8 +2,7 @@
 
 ## Project Status
 
--[x] Phase 1- Project planning and requirements -[x] Phase 2- UI/UX Designing -[x] Phase 3- Development of environment setup -[x] Phase 4- Git and GitHub source control -[x] Phase 5- Development of MySQL databse
--[] Phase 6- Node.js backend development
+-[x] Phase 1- Project planning and requirements -[x] Phase 2- UI/UX Designing -[x] Phase 3- Development of environment setup -[x] Phase 4- Git and GitHub source control -[x] Phase 5- Development of MySQL databse -[x] Phase 6- Node.js backend development
 -[] Phase 7- REST API development
 -[] Phase 8- Vue.js frontend development
 -[] Phase 9- Integration of Frontend and backend
@@ -88,3 +87,29 @@ The application is planned to be deployed to Microsoft Azure using GitHub action
 #### Sample Application Records
 
 ![Application Records](docs/screenshots/mysql-application-records.png)
+
+## Backend Development
+
+The Career Seeker backend is built using Node.js and Express.
+
+## Backend Testing
+
+The backend was tested using Node.js and Postman to verify availablity and database connectivity.
+
+### Backend Development Evidence
+
+#### MySQL Backend Connection
+
+![MySQL Backend Connection](docs/screenshots/mysql-backend-connection.png)
+
+#### Express Server Startup
+
+![Express Server Startup](docs/screenshots/express-server-running.png)
+
+#### Application Health Check
+
+![Application Health](docs/screenshots/postman-application-health.png)
+
+#### Database Health Check
+
+![Database Health](docs/screenshots/postman-database-health.png)
