@@ -2,8 +2,7 @@
 
 ## Project Status
 
--[x] Phase 1- Project planning and requirements -[x] Phase 2- UI/UX Designing -[x] Phase 3- Development of environment setup -[x] Phase 4- Git and GitHub source control
--[] Phase 5- Development of MySQL databse
+-[x] Phase 1- Project planning and requirements -[x] Phase 2- UI/UX Designing -[x] Phase 3- Development of environment setup -[x] Phase 4- Git and GitHub source control -[x] Phase 5- Development of MySQL databse
 -[] Phase 6- Node.js backend development
 -[] Phase 7- REST API development
 -[] Phase 8- Vue.js frontend development
@@ -68,3 +67,24 @@ The application is planned to be deployed to Microsoft Azure using GitHub action
 | UI/UX Design | Figma |
 | API Testing | Postman |
 | Development Environment | Visual Studio Code |
+
+### Database Documentation
+
+- [Database Schema Script](database/schema.sql)
+- [Sample Data Script](database/seed.sql)
+- [Database Design](docs/database-design.md)
+- [Database Testing](docs/database-testing.md)
+
+### Database Screenshots
+
+#### Table Structure
+
+![Database Table Structure](docs/screenshots/mysql-table-structure.png)
+
+#### Service Account Permissions
+
+![Service Account Permissions](docs/screenshots/mysql-service-account-permissions.png)
+
+#### Sample Application Records
+
+![Application Records](docs/screenshots/mysql-application-records.png)
