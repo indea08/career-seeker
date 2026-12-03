@@ -1,0 +1,249 @@
+/* Global color palette */
+:root {
+  --primary-pink: #b34e79;
+  --dark-pink: #91395f;
+  --light-pink: #fff5f8;
+  --border-pink: #ead5df;
+  --text-dark: #522d3e;
+  --text-muted: #876373;
+}
+
+/* General page styling */
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  margin: 0;
+  background-color: var(--light-pink);
+  color: var(--text-dark);
+  font-family: "Segoe UI", Arial, sans-serif;
+}
+
+#app {
+  min-height: 100vh;
+  display: flex;
+  flex-direction: column;
+}
+
+main {
+  flex: 1;
+}
+
+/* Navigation bar */
+.career-navbar {
+  background-color: white;
+  border-bottom: 1px solid var(--border-pink);
+  padding: 18px 0;
+}
+
+.navbar-brand {
+  color: var(--primary-pink);
+  font-size: 1.6rem;
+  font-weight: 700;
+  letter-spacing: -0.5px;
+}
+
+.navbar-brand:hover,
+.navbar-brand:focus {
+  color: var(--dark-pink);
+}
+
+.nav-link {
+  color: var(--text-dark);
+  font-weight: 500;
+}
+
+.nav-link:hover,
+.nav-link:focus {
+  color: var(--primary-pink);
+}
+
+/* Page headings */
+h1 {
+  font-size: 2.3rem;
+  font-weight: 700;
+  letter-spacing: -1px;
+}
+
+h2 {
+  font-weight: 600;
+}
+
+.page-description {
+  color: var(--text-muted);
+  font-size: 1.05rem;
+}
+
+/* Application cards */
+.application-card {
+  background-color: white;
+  border: 1px solid var(--border-pink);
+  border-radius: 14px;
+  box-shadow: 0 4px 18px rgba(179, 78, 121, 0.06);
+  overflow: hidden;
+}
+
+/* Form fields */
+.form-label {
+  color: var(--text-dark);
+  font-size: 0.9rem;
+  font-weight: 600;
+}
+
+.form-control,
+.form-select {
+  border: 1px solid var(--border-pink);
+  border-radius: 8px;
+  padding: 10px 12px;
+  color: var(--text-dark);
+}
+
+.form-control:focus,
+.form-select:focus {
+  border-color: var(--primary-pink);
+  box-shadow: 0 0 0 3px rgba(179, 78, 121, 0.12);
+}
+
+.form-control::placeholder {
+  color: #927e87;
+}
+
+/* Primary pink buttons */
+.btn-pink {
+  --bs-btn-color: #ffffff;
+  --bs-btn-bg: #b34e79;
+  --bs-btn-border-color: #b34e79;
+  --bs-btn-hover-color: #ffffff;
+  --bs-btn-hover-bg: #91395f;
+  --bs-btn-hover-border-color: #91395f;
+  --bs-btn-active-color: #ffffff;
+  --bs-btn-active-bg: #91395f;
+  --bs-btn-active-border-color: #91395f;
+  --bs-btn-disabled-bg: #b34e79;
+  --bs-btn-disabled-border-color: #b34e79;
+  --bs-btn-focus-shadow-rgb: 179, 78, 121;
+
+  padding: 10px 22px;
+  border-radius: 8px;
+  font-weight: 600;
+}
+
+/* Edit buttons */
+.btn-edit {
+  --bs-btn-color: #91395f;
+  --bs-btn-border-color: #b34e79;
+  --bs-btn-hover-color: #ffffff;
+  --bs-btn-hover-bg: #b34e79;
+  --bs-btn-hover-border-color: #b34e79;
+  --bs-btn-active-color: #ffffff;
+  --bs-btn-active-bg: #91395f;
+  --bs-btn-active-border-color: #91395f;
+  --bs-btn-focus-shadow-rgb: 179, 78, 121;
+}
+
+.btn-sm {
+  border-radius: 6px;
+  padding: 6px 12px;
+}
+
+/* Applications table */
+.table {
+  --bs-table-color: #522d3e;
+  --bs-table-border-color: #f0e3e9;
+}
+
+.table thead th {
+  background-color: #f8e6ee;
+  color: var(--text-dark);
+  font-size: 0.85rem;
+  font-weight: 600;
+  padding: 16px;
+  white-space: nowrap;
+}
+
+.table tbody td {
+  padding: 16px;
+  font-size: 0.9rem;
+}
+
+.table tbody tr:hover td {
+  background-color: #fff9fb;
+}
+
+/* Application status labels */
+.application-status {
+  display: inline-block;
+  padding: 6px 12px;
+  border-radius: 20px;
+  font-size: 0.75rem;
+  font-weight: 600;
+  white-space: nowrap;
+}
+
+.status-applied {
+  background-color: #eee8f5;
+  color: #6b4b91;
+}
+
+.status-under-review {
+  background-color: #e3edf9;
+  color: #345d91;
+}
+
+.status-interview {
+  background-color: #f8dce9;
+  color: #91395f;
+}
+
+.status-offer-received {
+  background-color: #dff3e5;
+  color: #28643e;
+}
+
+.status-rejected {
+  background-color: #fce3e3;
+  color: #a33d3d;
+}
+
+.status-withdrawn {
+  background-color: #ececec;
+  color: #626262;
+}
+
+/* Application count */
+.application-count {
+  color: var(--text-muted);
+  font-size: 0.85rem;
+}
+
+/* Footer */
+.career-footer {
+  background-color: white;
+  border-top: 1px solid var(--border-pink);
+  color: var(--text-muted);
+  font-size: 0.85rem;
+}
+
+/* Mobile responsiveness */
+@media (max-width: 576px) {
+  h1 {
+    font-size: 1.8rem;
+  }
+
+  .navbar-brand {
+    font-size: 1.3rem;
+  }
+
+  .nav-link {
+    font-size: 0.8rem;
+  }
+
+  .application-card {
+    border-radius: 10px;
+  }
+
+  .table {
+    min-width: 750px;
+  }
+}

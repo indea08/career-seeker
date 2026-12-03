@@ -2,11 +2,7 @@
 
 ## Project Status
 
--[x] Phase 1- Project planning and requirements -[x] Phase 2- UI/UX Designing -[x] Phase 3- Development of environment setup -[x] Phase 4- Git and GitHub source control -[x] Phase 5- Development of MySQL databse -[x] Phase 6- Node.js backend development -[x] Phase 7- REST API development
--[] Phase 8- Vue.js frontend development
--[] Phase 9- Integration of Frontend and backend
--[] Phase 10- Application functionality
--[] Phase 11- Application testing
+-[x] Phase 1- Project planning and requirements -[x] Phase 2- UI/UX Designing -[x] Phase 3- Development of environment setup -[x] Phase 4- Git and GitHub source control -[x] Phase 5- Development of MySQL databse -[x] Phase 6- Node.js backend development -[x] Phase 7- REST API development -[x] Phase 8- Vue.js frontend development -[x] Phase 9- Integration of Frontend and backend -[x] Phase 10- Application functionality -[x] Phase 11- Application testing
 -[] Phase 12- Deploying database to Azure
 -[] Phase 13- Deploying application to Azure
 -[] Phase 14- Configuration of CI/CD pipelien
@@ -118,3 +114,11 @@ The backend was tested using Node.js and Postman to verify availablity and datab
 The Career Seeker API uses Node.js and Express to perform CRUD operations against the MySQL database.
 
 All four CRUD operations were successfully tested using Postman and MySQL Workbench.
+
+## Frontend Development
+
+The Career Seeker frontend was developed using Vue.js, Vite, Bootsrap, and some custom CSS.
+
+## Functional Testing
+
+All CRUD operations and the frontend production build were successfully tested.
