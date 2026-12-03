@@ -2,11 +2,21 @@
 
 ## Project Status
 
--[x] Phase 1- Project planning and requirements -[x] Phase 2- UI/UX Designing -[x] Phase 3- Development of environment setup -[x] Phase 4- Git and GitHub source control -[x] Phase 5- Development of MySQL databse -[x] Phase 6- Node.js backend development -[x] Phase 7- REST API development -[x] Phase 8- Vue.js frontend development -[x] Phase 9- Integration of Frontend and backend -[x] Phase 10- Application functionality -[x] Phase 11- Application testing
--[] Phase 12- Deploying database to Azure
--[] Phase 13- Deploying application to Azure
--[] Phase 14- Configuration of CI/CD pipelien
--[] Phase 15- Finishing up final documentation
+- [x] Phase 1 - Project planning and requirements
+- [x] Phase 2 - UI/UX design
+- [x] Phase 3 - Development environment setup
+- [x] Phase 4 - Git and GitHub source control
+- [x] Phase 5 - MySQL database development
+- [x] Phase 6 - Node.js backend development
+- [x] Phase 7 - REST API development
+- [x] Phase 8 - Vue.js frontend development
+- [x] Phase 9 - Frontend and backend integration
+- [x] Phase 10 - Application functionality
+- [x] Phase 11 - Application testing
+- [ ] Phase 12 - Azure database deployment
+- [ ] Phase 13 - Azure application deployment
+- [ ] Phase 14 - CI/CD pipeline configuration
+- [ ] Phase 15 - Final documentation
 
 ## Project Overview
 
@@ -39,6 +49,12 @@ As a user, I want to filter applications by status so I can monitor progress.
 US-07
 As a user,I want to filter applications by expected salary.
 
+## UI/UX Design
+
+The initial website layout was designed in Figma.
+
+![Career Seeker Wireframe](docs/screenshots/career-seeker-wireframe.png)
+
 ## Deployment
 
 The application is planned to be deployed to Microsoft Azure using GitHub actions for CI/CD.
@@ -47,6 +63,9 @@ The application is planned to be deployed to Microsoft Azure using GitHub action
 -GitHub Repository URL: https://github.com/indea08/career-seeker
 
 ## Technology Stack
+
+| Component | Technology |
+| --------- | ---------- |
 
 | Frontend Framework | Vue.js |
 | Frontend Styling | Bootstrap and CSS |
@@ -114,6 +133,13 @@ The backend was tested using Node.js and Postman to verify availablity and datab
 The Career Seeker API uses Node.js and Express to perform CRUD operations against the MySQL database.
 
 All four CRUD operations were successfully tested using Postman and MySQL Workbench.
+
+| Method | Endpoint              | Purpose               |
+| ------ | --------------------- | --------------------- |
+| GET    | /api/applications     | Retrieve applications |
+| POST   | /api/applications     | Add an application    |
+| PUT    | /api/applications/:id | Update an application |
+| DELETE | /api/applications/:id | Delete an application |
 
 ## Frontend Development
 

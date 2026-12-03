@@ -20,13 +20,15 @@ const statuses = [
 ];
 
 // Form fields
-const emptyForm = () => ({
-  company_name: "",
-  job_title: "",
-  date_applied: "",
-  expected_salary: "",
-  status: "Applied",
-});
+function emptyForm() {
+  return {
+    company_name: "",
+    job_title: "",
+    date_applied: "",
+    expected_salary: "",
+    status: "Applied",
+  };
+}
 
 const form = ref(emptyForm());
 
@@ -66,20 +68,20 @@ async function saveApplication() {
   errorMessage.value = "";
   saving.value = true;
 
-  const payload = {
-    ...form.value,
-    expected_salary:
-      form.value.expected_salary === "" || form.value.expected_salary === null
-        ? null
-        : Number(form.value.expected_salary),
-  };
+  const payload = { ...form.value };
+
+  if (payload.expected_salary === "" || payload.expected_salary === null) {
+    payload.expected_salary = null;
+  } else {
+    payload.expected_salary = Number(payload.expected_salary);
+  }
 
   const isEditing = editingId.value !== null;
+  let endpoint = "/api/applications";
 
-  const endpoint = isEditing
-    ? `/api/applications/${editingId.value}`
-    : "/api/applications";
-
+  if (isEditing) {
+    endpoint = `/api/applications/${editingId.value}`;
+  }
   try {
     await apiRequest(endpoint, {
       method: isEditing ? "PUT" : "POST",
@@ -173,12 +175,12 @@ const filteredApplications = computed(() => {
   }
 
   results.sort((a, b) => {
-    const comparison =
-      a.date_applied.localeCompare(b.date_applied) || a.id - b.id;
+    if (sortOrder.value === "newest") {
+      return b.date_applied.localeCompare(a.date_applied);
+    }
 
-    return sortOrder.value === "newest" ? -comparison : comparison;
+    return a.date_applied.localeCompare(b.date_applied);
   });
-
   return results;
 });
 

@@ -111,17 +111,17 @@ h2 {
 
 /* Primary pink buttons */
 .btn-pink {
-  --bs-btn-color: #ffffff;
-  --bs-btn-bg: #b34e79;
-  --bs-btn-border-color: #b34e79;
-  --bs-btn-hover-color: #ffffff;
-  --bs-btn-hover-bg: #91395f;
-  --bs-btn-hover-border-color: #91395f;
-  --bs-btn-active-color: #ffffff;
-  --bs-btn-active-bg: #91395f;
-  --bs-btn-active-border-color: #91395f;
-  --bs-btn-disabled-bg: #b34e79;
-  --bs-btn-disabled-border-color: #b34e79;
+  --bs-btn-color: white;
+  --bs-btn-bg: var(--primary-pink);
+  --bs-btn-border-color: var(--primary-pink);
+  --bs-btn-hover-color: white;
+  --bs-btn-hover-bg: var(--dark-pink);
+  --bs-btn-hover-border-color: var(--dark-pink);
+  --bs-btn-active-color: white;
+  --bs-btn-active-bg: var(--dark-pink);
+  --bs-btn-active-border-color: var(--dark-pink);
+  --bs-btn-disabled-bg: var(--primary-pink);
+  --bs-btn-disabled-border-color: var(--primary-pink);
   --bs-btn-focus-shadow-rgb: 179, 78, 121;
 
   padding: 10px 22px;
@@ -131,14 +131,14 @@ h2 {
 
 /* Edit buttons */
 .btn-edit {
-  --bs-btn-color: #91395f;
-  --bs-btn-border-color: #b34e79;
-  --bs-btn-hover-color: #ffffff;
-  --bs-btn-hover-bg: #b34e79;
-  --bs-btn-hover-border-color: #b34e79;
-  --bs-btn-active-color: #ffffff;
-  --bs-btn-active-bg: #91395f;
-  --bs-btn-active-border-color: #91395f;
+  --bs-btn-color: var(--dark-pink);
+  --bs-btn-border-color: var(--primary-pink);
+  --bs-btn-hover-color: white;
+  --bs-btn-hover-bg: var(--primary-pink);
+  --bs-btn-hover-border-color: var(--primary-pink);
+  --bs-btn-active-color: white;
+  --bs-btn-active-bg: var(--dark-pink);
+  --bs-btn-active-border-color: var(--dark-pink);
   --bs-btn-focus-shadow-rgb: 179, 78, 121;
 }
 

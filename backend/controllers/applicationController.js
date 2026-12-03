@@ -1,5 +1,15 @@
 const db = require("../config/db");
 
+const validStatuses = [
+  "Applied",
+  "Under Review",
+  "Interview",
+  "Offer Received",
+  "Rejected",
+  "Withdrawn",
+];
+
+// Retrieve all job applications
 // Retrieve all job applications
 async function getApplications(req, res) {
   try {
@@ -72,15 +82,6 @@ async function createApplication(req, res) {
     }
 
     // Validate application status
-    const validStatuses = [
-      "Applied",
-      "Under Review",
-      "Interview",
-      "Offer Received",
-      "Rejected",
-      "Withdrawn",
-    ];
-
     if (!validStatuses.includes(status)) {
       return res.status(400).json({
         error: "Invalid application status",
@@ -88,12 +89,11 @@ async function createApplication(req, res) {
     }
 
     // Validate optional salary
-    const salary =
-      expected_salary === undefined ||
-      expected_salary === null ||
-      expected_salary === ""
-        ? null
-        : expected_salary;
+    let salary = expected_salary;
+
+    if (salary === undefined || salary === "") {
+      salary = null;
+    }
 
     if (
       salary !== null &&
@@ -135,7 +135,7 @@ async function updateApplication(req, res) {
     const id = Number(req.params.id);
 
     // Validate application ID
-    if (!Number.isInteger(id) || id <= 0 || id > 2147483647) {
+    if (!Number.isInteger(id) || id <= 0) {
       return res.status(400).json({
         error: "Invalid application ID",
       });
@@ -180,15 +180,6 @@ async function updateApplication(req, res) {
     }
 
     // Validate application status
-    const validStatuses = [
-      "Applied",
-      "Under Review",
-      "Interview",
-      "Offer Received",
-      "Rejected",
-      "Withdrawn",
-    ];
-
     if (!validStatuses.includes(status)) {
       return res.status(400).json({
         error: "Invalid application status",
@@ -196,12 +187,11 @@ async function updateApplication(req, res) {
     }
 
     // Validate optional salary
-    const salary =
-      expected_salary === undefined ||
-      expected_salary === null ||
-      expected_salary === ""
-        ? null
-        : expected_salary;
+    let salary = expected_salary;
+
+    if (salary === undefined || salary === "") {
+      salary = null;
+    }
 
     if (
       salary !== null &&
@@ -259,7 +249,7 @@ async function deleteApplication(req, res) {
   try {
     const id = Number(req.params.id);
 
-    if (!Number.isInteger(id) || id <= 0 || id > 2147483647) {
+    if (!Number.isInteger(id) || id <= 0) {
       return res.status(400).json({
         error: "Invalid application ID",
       });
