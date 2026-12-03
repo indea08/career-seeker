@@ -13,7 +13,7 @@
 - [x] Phase 9 - Frontend and backend integration
 - [x] Phase 10 - Application functionality
 - [x] Phase 11 - Application testing
-- [ ] Phase 12 - Azure database deployment
+- [x] Phase 12 - Azure database deployment
 - [ ] Phase 13 - Azure application deployment
 - [ ] Phase 14 - CI/CD pipeline configuration
 - [ ] Phase 15 - Final documentation
@@ -101,6 +101,20 @@ The application is planned to be deployed to Microsoft Azure using GitHub action
 #### Sample Application Records
 
 ![Application Records](docs/screenshots/mysql-application-records.png)
+
+## Azure Database Deployment
+
+The MySQL database was deplioyed to Azure Database for MySQL Flexible Server.
+
+- Region: East US
+- MySQL Version: 8.0
+- Computer Tier: Burstable B1ms
+- Database: career_seeker_db
+- Storage: 20 GiB
+
+### Azure Database Records
+
+![Azure MySQL Records](docs/screenshots/azure-mysql-application-records.png)
 
 ## Backend Development
 
