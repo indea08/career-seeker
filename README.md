@@ -15,7 +15,7 @@
 - [x] Phase 11 - Application testing
 - [x] Phase 12 - Azure database deployment
 - [x] Phase 13 - Cloud application deployment (Render)
-- [ ] Phase 14 - CI/CD pipeline configuration
+- [x] Phase 14 - CI/CD pipeline configuration
 - [ ] Phase 15 - Final documentation
 
 ## Project Overview
@@ -92,7 +92,7 @@ The following was testing in the cloud environment:
 | Source Control | Git and GitHub |
 | Cloud Hosting | Render Web Service |
 | Cloud Database | Azure Database for MySQL Flexible Server |
-| CI/CD | GitHub Actions (Planned)|
+| CI/CD | GitHub Actions|
 | UI/UX Design | Figma |
 | API Testing | Postman |
 | Development Environment | Visual Studio Code |
@@ -178,3 +178,9 @@ The Career Seeker frontend was developed using Vue.js, Vite, Bootsrap, and some 
 ## Functional Testing
 
 All CRUD operations and the frontend production build were successfully tested.
+
+## CI/CD Pipeline
+
+Career Seeker uses GitHub Actions to automate the application build and deployment process.
+
+Workflow file: .github/workflows/deploy.yml
