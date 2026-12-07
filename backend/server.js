@@ -23,7 +23,7 @@ app.use(
 app.use(express.json());
 
 // Root endpoint
-app.get("/", (req, res) => {
+app.get("/api", (req, res) => {
   res.status(200).json({
     message: "Welcome to the Career Seeker API!",
     status: "running",
@@ -61,6 +61,9 @@ app.get("/api/health/db", async (req, res) => {
 
 // Application API routes
 app.use("/api/applications", applicationRoutes);
+
+// Serve the Vue frontend
+app.use(express.static(path.join(__dirname, "public")));
 
 // Handle unknown routes
 app.use((req, res) => {

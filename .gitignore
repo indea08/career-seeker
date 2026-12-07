@@ -31,3 +31,6 @@ Thumbs.db
 
 # Test coverage
 coverage/
+
+# Compiled frontend deployment files
+backend/public/
