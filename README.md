@@ -16,11 +16,11 @@
 - [x] Phase 12 - Azure database deployment
 - [x] Phase 13 - Cloud application deployment (Render)
 - [x] Phase 14 - CI/CD pipeline configuration
-- [ ] Phase 15 - Final documentation
+- [x] Phase 15 - Final documentation
 
 ## Project Overview
 
-Career Seeker is a web application hosted on the cloud that assists graduate students with tracking and managing job applications. It provides a centralized place for recording employment opportunities, monitoring application statuses, and comparing salaries.
+Career Seeker is a web application hosted on the Render cloud platform that assists graduate students with tracking and managing job applications. It provides a centralized place for recording employment opportunities, monitoring application statuses, and comparing salaries.
 
 ## User Story
 
