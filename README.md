@@ -14,7 +14,7 @@
 - [x] Phase 10 - Application functionality
 - [x] Phase 11 - Application testing
 - [x] Phase 12 - Azure database deployment
-- [ ] Phase 13 - Azure application deployment
+- [x] Phase 13 - Cloud application deployment (Render)
 - [ ] Phase 14 - CI/CD pipeline configuration
 - [ ] Phase 15 - Final documentation
 
@@ -57,10 +57,26 @@ The initial website layout was designed in Figma.
 
 ## Deployment
 
-The application is planned to be deployed to Microsoft Azure using GitHub actions for CI/CD.
+Career Seeker is deployed using Render for the application hosting and Microsft Azure for database hosting.
 
--Live Application URL: Currently pending deployment
+-Live Application URL: https://career-seeker.onrender.com/
 -GitHub Repository URL: https://github.com/indea08/career-seeker
+-Application Hosting: Render Web Service
+-Database Hosting: Azure Database for MySQL Flexible Server
+
+Azure App Service was originally selected for application hosting, however, because of an issue due to subscription quota restrictions, Render was selected as an alternate cloud hosting provider.
+
+The Vue.js frontend is built and served through the Express backend. The backend connects to the Azure MySQL database.
+
+## Deployment Testing
+
+The following was testing in the cloud environment:
+
+-Application and database health endpoints
+-Creating, reading, updating, and deleting applications
+-Sorting applications by date
+-Filtering applications by status and salary
+-Public HTTPS accessibility
 
 ## Technology Stack
 
@@ -74,9 +90,9 @@ The application is planned to be deployed to Microsoft Azure using GitHub action
 | Database | MySQL |
 | API | REST API |
 | Source Control | Git and GitHub |
-| Cloud Hosting | Microsoft Azure App Service |
-| Cloud Database | Azure Database for MySQL |
-| CI/CD | GitHub Actions |
+| Cloud Hosting | Render Web Service |
+| Cloud Database | Azure Database for MySQL Flexible Server |
+| CI/CD | GitHub Actions (Planned)|
 | UI/UX Design | Figma |
 | API Testing | Postman |
 | Development Environment | Visual Studio Code |
