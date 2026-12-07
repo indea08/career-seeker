@@ -478,6 +478,6 @@ onMounted(fetchApplications);
   </main>
 
   <footer class="career-footer text-center py-4">
-    Career Seeker | Your next opportunity starts here.
+    Career Seeker | Simplify Your Job Search
   </footer>
 </template>
